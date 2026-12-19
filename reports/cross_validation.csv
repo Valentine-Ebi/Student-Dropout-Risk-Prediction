@@ -1,0 +1,9 @@
+snapshot,model,cv_ap_mean,cv_ap_sd,cv_auc_mean,cv_recall_at_budget_mean
+Enrolment,Prior baseline,0.321277,0.000715,0.500000,0.088824
+Enrolment,Logistic regression,0.565907,0.034559,0.729977,0.211960
+Enrolment,Random forest,0.561477,0.024420,0.725366,0.212856
+Enrolment,Histogram gradient boosting,0.551443,0.031410,0.710563,0.214619
+Enrolment + Semester 1,Prior baseline,0.321277,0.000715,0.500000,0.088824
+Enrolment + Semester 1,Logistic regression,0.802961,0.019847,0.867003,0.295517
+Enrolment + Semester 1,Random forest,0.811420,0.017224,0.874276,0.298172
+Enrolment + Semester 1,Histogram gradient boosting,0.806290,0.020012,0.868154,0.299042

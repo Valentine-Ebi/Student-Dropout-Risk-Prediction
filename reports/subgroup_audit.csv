@@ -1,0 +1,5 @@
+snapshot,reported_gender_code,n,dropouts,alerts,caught,recall,precision
+Enrolment,0,570,139,42,21,0.151079,0.500000
+Enrolment,1,315,145,47,36,0.248276,0.765957
+Enrolment + Semester 1,0,570,139,39,36,0.258993,0.923077
+Enrolment + Semester 1,1,315,145,50,48,0.331034,0.960000

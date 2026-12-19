@@ -1,0 +1,6 @@
+# Local Python and Jupyter files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
