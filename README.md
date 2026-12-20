@@ -64,9 +64,13 @@ The input is `Data/Raw/data.csv`. If the CSV is not included in the checkout, it
 | [Subgroup audit](reports/subgroup_audit.csv) | Aggregate error metrics by reported gender code; gender was excluded from modelling |
 | [Project guide](PROJECT_GUIDE.md) | Quick reference for the project files and workflow |
 
-## Limitations and responsible use
-
-The data comes from one institution and was evaluated with an internal split, not a future or external cohort. The analysis does not establish that any input causes dropout or that an intervention would prevent it. The subgroup checks are descriptive and do not establish fairness. Before any operational use, the model would need validation on a dated cohort, a clearly defined decision point.
+## Limitations and Responsible Use
+- **Generalisability:** The dataset comes from a single institution, and the model was evaluated using an internal held-out test set rather than an independent or subsequent student cohort.
+- **Causal interpretation:** The findings identify predictive relationships but do not establish that any feature causes student dropout or that interventions would prevent it.
+- **Intervention timing:** The absence of withdrawal timestamps limits the ability to determine whether first-semester predictions could support timely intervention.
+- **Fairness:** The subgroup analysis provides descriptive insights into performance disparities but does not establish that the model is fair across all student groups.
+- **Operational readiness:** Real-world implementation would require prospective validation, clearly defined prediction timelines, probability calibration, and appropriate intervention procedures.
+The model is intended to support academic advisers in identifying students who may benefit from additional support, rather than automate decisions affecting students' academic status or access to institutional services.
 
 ## Dataset credit
 
